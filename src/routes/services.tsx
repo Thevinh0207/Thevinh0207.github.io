@@ -12,8 +12,7 @@ export const Route = createFileRoute("/services")({
       { title: "Services — The Vinh Vuong" },
       {
         name: "description",
-        content:
-          "TODO.",
+        content: "TODO.",
       },
       { property: "og:title", content: "Services — The Vinh Vuong" },
     ],

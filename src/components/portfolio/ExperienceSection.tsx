@@ -2,7 +2,7 @@ import { FadeIn } from "./FadeIn";
 
 const EXPERIENCE = [
   {
-    role: "No Experience Yet :(",
+    role: "No Professional Experience Yet :(",
     // company: "HeyFood",
     // period: "Desde Sep. 2025",
     // location: "Cartagena, Colombia",
@@ -23,7 +23,10 @@ export function ExperienceSection() {
         <FadeIn y={40}>
           <h2
             className="font-black uppercase tracking-tight leading-none text-center mb-16 sm:mb-20 md:mb-28"
-            style={{ color: "var(--page-fg-invert)", fontSize: "clamp(3rem, 12vw, 160px)" }}
+            style={{
+              color: "var(--page-fg-invert)",
+              fontSize: "clamp(3rem, 12vw, 160px)",
+            }}
           >
             Experience
           </h2>
@@ -37,7 +40,8 @@ export function ExperienceSection() {
               y={30}
               className="flex flex-col md:flex-row items-start gap-4 sm:gap-6 md:gap-12 py-8 sm:py-10 md:py-12"
               style={{
-                borderTop: "1px solid color-mix(in srgb, var(--page-fg-invert) 15%, transparent)",
+                borderTop:
+                  "1px solid color-mix(in srgb, var(--page-fg-invert) 15%, transparent)",
                 borderBottom:
                   i === EXPERIENCE.length - 1
                     ? "1px solid color-mix(in srgb, var(--page-fg-invert) 15%, transparent)"
@@ -48,13 +52,19 @@ export function ExperienceSection() {
               <div className="md:w-[220px] flex-shrink-0 pt-2">
                 <span
                   className="font-semibold tracking-wide block"
-                  style={{ color: "var(--page-fg-invert)", fontSize: "clamp(0.9rem, 1.5vw, 1.1rem)" }}
+                  style={{
+                    color: "var(--page-fg-invert)",
+                    fontSize: "clamp(0.9rem, 1.5vw, 1.1rem)",
+                  }}
                 >
                   {exp.period}
                 </span>
                 <span
                   className="font-medium block mt-1"
-                  style={{ color: "var(--page-fg-invert)", fontSize: "clamp(0.8rem, 1.2vw, 0.95rem)" }}
+                  style={{
+                    color: "var(--page-fg-invert)",
+                    fontSize: "clamp(0.8rem, 1.2vw, 0.95rem)",
+                  }}
                 >
                   {exp.location}
                 </span>
@@ -74,9 +84,12 @@ export function ExperienceSection() {
                   {exp.role}
                   <span
                     className="block sm:inline font-normal mt-1 sm:mt-0 sm:ml-2 normal-case tracking-normal font-sans"
-                    style={{ opacity: 0.6, fontSize: "clamp(0.9rem, 1.5vw, 1.4rem)" }}
+                    style={{
+                      opacity: 0.6,
+                      fontSize: "clamp(0.9rem, 1.5vw, 1.4rem)",
+                    }}
                   >
-                     {exp.company}
+                    {exp.company}
                   </span>
                 </h3>
 

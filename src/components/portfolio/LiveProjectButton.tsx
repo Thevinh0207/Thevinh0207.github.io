@@ -6,7 +6,11 @@ interface LiveProjectButtonProps {
   isPrivate?: boolean;
 }
 
-export function LiveProjectButton({ url, isBlocked, isPrivate }: LiveProjectButtonProps) {
+export function LiveProjectButton({
+  url,
+  isBlocked,
+  isPrivate,
+}: LiveProjectButtonProps) {
   const className =
     "inline-flex items-center gap-1.5 rounded-full border-2 transition-colors hover:bg-[var(--page-fg)]/10 font-medium uppercase tracking-widest px-3 py-2 text-[10px] sm:px-6 sm:py-2.5 sm:text-xs md:px-8 md:py-3 md:text-sm lg:px-10 lg:py-3.5 lg:text-base";
   const style = { borderColor: "var(--page-fg)", color: "var(--page-fg)" };
@@ -15,8 +19,8 @@ export function LiveProjectButton({ url, isBlocked, isPrivate }: LiveProjectButt
   const tooltipText = isBlocked
     ? "In development / Coming soon"
     : isPrivate
-    ? "Repository is private"
-    : "";
+      ? "Repository is private"
+      : "";
 
   const children = (
     <>
