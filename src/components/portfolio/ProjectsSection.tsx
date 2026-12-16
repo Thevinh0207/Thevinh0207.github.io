@@ -144,26 +144,6 @@ const PROJECTS = [
   },
   {
     num: "07",
-    category: "School Group Project",
-    name: "PetConnect — Pet Adoption",
-    desc: "A full-featured pet adoption web platform where visitors browse adoptable pets by category and advanced filters, registered users submit and track adoption requests, and admins manage pets, users, and requests from a dedicated dashboard.",
-    bullets: [
-      "Guest browsing with category tabs (Dog / Cat / Bird / Rabbit), advanced filters (breed, age, size, location), live AJAX search, and dedicated pet-detail pages with adoption CTAs.",
-      "Hardened auth flow: registration, bcrypt password hashing, email-based 2FA (6-digit code, 3-attempt lockout, 5-min expiry), hashed one-time password-reset codes, and timing-safe comparisons on every code check.",
-      "Rich profile center with avatar uploads (image-type whitelist, 5 MB cap, randomized filenames), theme / language / notification preferences, adoption history, and self-serve account deletion with confirmation modal.",
-      "Site-wide middleware stack: security headers (X-Frame-Options, CSP, Permissions-Policy), maintenance-mode toggle, custom 404, role-guarded admin routes, and session regeneration on authentication.",
-    ],
-    stack: [
-      { name: "PHP", slug: "php" },
-      { name: "Slim Framework", slug: "slim", icon: slimIcon },
-      { name: "SQLite", slug: "sqlite" },
-      { name: "Composer", slug: "composer" },
-    ],
-    image: petConnect,
-    url: "https://github.com/OliverDAvino/eCommerceProject.git",
-  },
-  {
-    num: "08",
     category: "Hackathon project - team-based",
     name: "Wreads",
     desc: "wreads is a study helper. Upload a PDF or your notes and it turns them into a monkeytype-style typing test: the pages of your document become the words you type. Typing the material is how you study it.",
