@@ -5,7 +5,7 @@ import { ThemeToggle } from "@/components/portfolio/ThemeToggle";
 import { ScrollProgressBar } from "@/components/portfolio/ScrollProgressBar";
 import { FooterSection } from "@/components/portfolio/FooterSection";
 
-const RESUME_PATH = "/The Vinh resume - Latex.pdf";
+const RESUME_PATH = "/TheVinhResume___new.pdf";
 
 export const Route = createFileRoute("/resume")({
   head: () => ({
@@ -72,7 +72,10 @@ function ResumePage() {
               download
               className="btn-primary inline-flex items-center gap-2 rounded-full px-4 py-2 md:px-5 md:py-2.5 text-xs md:text-sm font-semibold tracking-wide transition-all duration-300 hover:scale-[1.03]"
             >
-              <Download className="h-3.5 w-3.5 md:h-4 md:w-4" strokeWidth={2.5} />
+              <Download
+                className="h-3.5 w-3.5 md:h-4 md:w-4"
+                strokeWidth={2.5}
+              />
               <span className="hidden sm:inline">Download PDF</span>
               <span className="sm:hidden">PDF</span>
             </a>
@@ -121,7 +124,7 @@ function ResumePage() {
         </div>
       </div>
 
-        <FooterSection />
+      <FooterSection />
     </main>
   );
 }
